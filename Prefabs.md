@@ -1,1 +1,0 @@
-folder containing a collection of prefabs.
